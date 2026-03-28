@@ -1,0 +1,19 @@
+{
+  "edges": [
+    {
+      "from": "attention",
+      "to": "transformer",
+      "type": "composition"
+    },
+    {
+      "from": "transformer",
+      "to": "llm",
+      "type": "foundation"
+    },
+    {
+      "from": "llm",
+      "to": "rag",
+      "type": "extension"
+    }
+  ]
+}

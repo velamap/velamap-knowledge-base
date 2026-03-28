@@ -1,0 +1,10 @@
+{
+  "id": "llm",
+  "title": "Large Language Model",
+  "type": "concept",
+  "layers": ["model-layer"],
+  "tags": ["gpt", "nlp"],
+  "aliases": ["LLM"],
+  "status": "emerging",
+  "importance": 5
+}

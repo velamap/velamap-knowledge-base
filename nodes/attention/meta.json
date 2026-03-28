@@ -1,0 +1,10 @@
+{
+  "id": "attention",
+  "title": "Attention Mechanism",
+  "type": "concept",
+  "layers": ["ai-infra"],
+  "tags": ["mechanism"],
+  "aliases": ["Attention"],
+  "status": "stable",
+  "importance": 5
+}

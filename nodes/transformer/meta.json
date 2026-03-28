@@ -1,0 +1,10 @@
+{
+  "id": "transformer",
+  "title": "Transformer",
+  "type": "concept",
+  "layers": ["ai-infra"],
+  "tags": ["deep-learning", "attention"],
+  "aliases": ["Transformer"],
+  "status": "stable",
+  "importance": 5
+}

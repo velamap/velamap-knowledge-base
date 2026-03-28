@@ -1,0 +1,8 @@
+{
+  "nodes": [
+    { "id": "transformer", "title": "Transformer", "path": "nodes/transformer" },
+    { "id": "attention", "title": "Attention Mechanism", "path": "nodes/attention" },
+    { "id": "llm", "title": "Large Language Model", "path": "nodes/llm" },
+    { "id": "rag", "title": "RAG", "path": "nodes/rag" }
+  ]
+}

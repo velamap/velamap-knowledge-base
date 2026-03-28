@@ -1,0 +1,10 @@
+{
+  "id": "rag",
+  "title": "RAG",
+  "type": "concept",
+  "layers": ["application-layer"],
+  "tags": ["retrieval"],
+  "aliases": ["RAG"],
+  "status": "emerging",
+  "importance": 5
+}

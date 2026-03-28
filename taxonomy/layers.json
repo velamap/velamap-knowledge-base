@@ -1,0 +1,8 @@
+{
+  "layers": [
+    { "id": "ai-infra", "name": "AI基础设施层" },
+    { "id": "model-layer", "name": "模型层" },
+    { "id": "application-layer", "name": "应用层" },
+    { "id": "agent-framework", "name": "Agent框架层" }
+  ]
+}
